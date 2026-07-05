@@ -75,5 +75,5 @@ C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /target:winexe /referenc
 ### 1. Клонирование репозитория
 
 ```bash
-git clone https://github.com/sidenevkirill/SecureWipeShamoon.git
-cd SecureWipeShamoon
+git clone https://github.com/sidenevkirill/SecureWipe.git
+cd SecureWipe
